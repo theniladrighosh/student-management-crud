@@ -1,26 +1,21 @@
-# Student Management System
+# Student Manager
 
-A simple CRUD application built using Node.js, Express.js, MongoDB, and Mongoose to reinforce MongoDB fundamentals.
+A simple CRUD app built with Node.js, Express, EJS, and MongoDB.
 
 ## Features
-
-- Add Student
-- View Students
-- Update Student
-- Delete Student
+- Add, view, edit, and delete students
+- MongoDB database with Mongoose
 
 ## Tech Stack
-
 - Node.js
-- Express.js
-- MongoDB
-- Mongoose
+- Express
 - EJS
+- MongoDB + Mongoose
+- Method-Override
 
-## What I Practiced
-
-- MongoDB Connection
-- Mongoose Schemas & Models
-- CRUD Operations
-- Express Routing
-- EJS Templating
+## Run Locally
+1. Clone the repo
+2. Run `npm install`
+3. Start MongoDB
+4. Run `node app.js`
+5. Open `http://localhost:3000/students`
