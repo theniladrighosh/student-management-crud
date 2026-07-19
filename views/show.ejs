@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title><%= student.name %></title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <nav>
+    <h1>Student Manager</h1>
+    <a href="/students" class="btn">← Back</a>
+  </nav>
+
+  <div class="form-card">
+    <h2 style="margin-bottom:1.5rem"><%= student.name %></h2>
+
+    <table>
+      <tr>
+        <th>Name</th>
+        <td><%= student.name %></td>
+      </tr>
+      <tr>
+        <th>Age</th>
+        <td><%= student.age %></td>
+      </tr>
+      <tr>
+        <th>Course</th>
+        <td><%= student.course %></td>
+      </tr>
+      <tr>
+        <th>Email</th>
+        <td><%= student.email %></td>
+      </tr>
+      <tr>
+        <th>Marks</th>
+        <td><%= student.marks %></td>
+      </tr>
+    </table>
+
+    <div class="actions" style="margin-top:1.5rem">
+      <a href="/students/<%= student._id %>/edit" class="btn">Edit</a>
+      <form action="/students/<%= student._id %>?_method=DELETE" method="POST">
+        <button class="btn btn-danger">Delete</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
